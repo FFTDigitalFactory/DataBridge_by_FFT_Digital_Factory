@@ -1,6 +1,6 @@
 ## Overview
 
-The FFT DataBridge connects edge devices in manufacturing with the Snowflake or Databricks Cloud. It is specifically tailored for Siemens Industrial Edge and runs locally on the edge device. The app enables secure, configurable, and consistent transmission of production data to the cloud for analysis.
+The FFT DataBridge connects edge devices in manufacturing with the Snowflake, Databricks or AWS Cloud. It is specifically tailored for Siemens Industrial Edge and runs locally on the edge device. The app enables secure, configurable, and consistent transmission of production data to the cloud for analysis.
 
 ## Functionality
 
@@ -17,10 +17,11 @@ The FFT DataBridge connects edge devices in manufacturing with the Snowflake or 
 
 The FFT DataBridge is built with security and reliability in mind:
 
-- Southbound connection to Snowflake or Databricks
+- Southbound connection to Snowflake, Databricks or AWS
 - Asymmetric authentication using encrypted key files (public/private key pair) for Snowflake
 - O_Auth secret key authentication for Databricks
+- IAM Roles Anywhere for AWS
 
 ## Documentation
-[User Manual – FFT DataBridge](UserManual_DataBridge_V003.pdf)
+[User Manual – FFT DataBridge](UserManual_DataBridge_V_3_1_0.pdf)
 
